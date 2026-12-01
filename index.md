@@ -5,6 +5,8 @@
 
 [agilejava.eu](https://agilejava.eu)
 
+[Conferences](/conferences/)
+
 - [Bluesky](https://bsky.app/profile/theguywiththeduketattoo.com)
 - [LinkedIn](https://www.linkedin.com/in/ivargrimstad/)
 - [Mastodon](https://mastodon.social/@ivar_grimstad)
