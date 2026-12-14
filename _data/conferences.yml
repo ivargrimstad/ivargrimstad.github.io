@@ -1275,6 +1275,11 @@ years:
     location: Sofia 🇧🇬
     date: Dec 10-12
 
+  - name: Jakarta EE Tech Talk
+    url: 
+    location: online 🌐
+    date: Nov 27
+
   - name: Devoxx Morocco
     url: 
     location: Agadir 🇲🇦
@@ -1299,4 +1304,481 @@ years:
     url: 
     location: Ludwigsburg 🇩🇪
     date: Oct 21-24
-    
+
+  - name: Oracle Code One
+    url: 
+    location: San Francisco, CA 🇺🇸
+    date: Sep 16-19
+
+  - name: JakartaOne Livestream
+    url: https://jakartaone.org
+    location: online 🌐
+    date: Sep 13
+
+  - name: J4K
+    url: https://www.j4k.io/conference-details
+    location: Orlando, FL 🇺🇸
+    date: Jul 30
+
+  - name: Java Cloud Africa
+    url: 
+    location: Johannesburg 🇿🇦
+    date: Jul 24-25
+
+  - name: DevTalks Romania
+    url: https://www.devtalks.ro/bucharest/
+    location: Bucharest 🇷🇴
+    date: Jun 6
+
+  - name: QCon São Paulo
+    url: https://qconsp.com/
+    location: São Paulo 🇧🇷
+    date: May 6
+
+  - name: Cybercom Event
+    url: 
+    location: Gothenburg 🇸🇪
+    date: Apr 8
+
+  - name: JavaLand
+    url: https://javaland.eu
+    location: Brühl 🇩🇪
+    date: Mar 19
+
+  - name: ConFoo
+    url: https://confoo.ca
+    location: Montreal 🇨🇦
+    date: Mar 13-15
+
+  - name: Devnexus
+    url: https://devnexus.com
+    location: Atlanta, GA 🇺🇸
+    date: Mar 7
+
+  - name: Jfokus
+    url: https://jfokus.se
+    location: Stockholm 🇸🇪
+    date: Feb 6
+
+- year: 2018
+  conferences:
+
+  - name: Oracle Groundbreakers APAC Tour
+    url: 
+    location: Wellington 🇳🇿
+    date: Nov 23
+
+  - name: Oracle Groundbreakers APAC Tour
+    url: 
+    location: Melbourne 🇦🇺
+    date: Nov 21
+
+  - name: Oracle Groundbreakers APAC Tour
+    url: 
+    location: Perth 🇦🇺
+    date: Nov 19
+
+  - name: Devoxx Belgium
+    url: https://devoxx.be
+    location: Antwerp 🇧🇪
+    date: Nov 11-12
+
+  - name: Oracle Code One
+    url: https://www.oracle.com/code-one/index.html
+    location: San Francisco, CA 🇺🇸
+    date: Oct 22-25
+
+  - name: jDays
+    url: https://jdays.se
+    location: Gothenburg 🇸🇪
+    date: Sep 25
+
+  - name: Day of the Programmer
+    url: https://dayoftheprogrammer.se/
+    location: Jönköping 🇸🇪
+    date: Sep 13
+
+  - name: Java Cloud Conference
+    url: http://j-sa.co/
+    location: Cape Town 🇿🇦
+    date: Jul 19-20
+
+  - name: EclipseCon France
+    url: https://www.eclipsecon.org/france2018/
+    location: Toulouse 🇫🇷
+    date: Jun 13-14
+
+  - name: JDK.IO
+    url: https://jdk.io/
+    location: Copenhagen 🇩🇰
+    date: Jun 11
+
+  - name: Devsum
+    url: http://www.devsum.se
+    location: Stockholm 🇸🇪
+    date: May 31
+
+  - name: Devoxx UK
+    url: https://www.devoxx.co.uk
+    location: London 🇬🇧
+    date: May 10
+
+  - name: Java With the Best
+    url: https://java.withthebest.com
+    location: online 🌐
+    date: Apr 18
+
+  - name: JavaLand
+    url: https://www.javaland.eu/en/home/
+    location: Brühl 🇩🇪
+    date: Mar 14
+
+  - name: Devnexus
+    url: https://devnexus.com/
+    location: Atlanta, GA 🇺🇸
+    date: Feb 22
+
+  - name: Jfokus
+    url: http://www.jfokus.se/jfokus/
+    location: Stockholm 🇸🇪
+    date: Feb 7
+
+  - name: CodeMash
+    url: 
+    location: Sandusky, OH 🇺🇸
+    date: Jan 12-13
+
+- year: 2017
+  conferences:
+
+  - name: JVM-Con
+    url: http://jvm-con.de/
+    location: Köln 🇩🇪
+    date: Nov 28
+
+  - name: Devoxx Morocco
+    url: https://devoxx.ma
+    location: Casablanca 🇲🇦
+    date: Nov 20
+
+  - name: Devoxx Belgium
+    url: https://devoxx.be
+    location: Antwerp 🇧🇪
+    date: Nov 16
+
+  - name: Øredev
+    url: http://oredev.org/
+    location: Malmö 🇸🇪
+    date: Nov 8
+
+  - name: JavaDay Ukraine
+    url: http://javaday.org.ua/
+    location: Kyiv 🇺🇦
+    date: Nov 4
+
+  - name: JavaOne
+    url: https://www.oracle.com/javaone/index.html
+    location: San Francisco, CA 🇺🇸
+    date: Oct 1-3
+
+  - name: JavaZone
+    url: https://2017.javazone.no/
+    location: Oslo 🇳🇴
+    date: Sep 14
+
+  - name: DWX Developer Week
+    url: http://www.developer-week.de/
+    location: Nürnberg 🇩🇪
+    date: Jun 26
+
+  - name: JBCNConf
+    url: http://www.jbcnconf.com/2017/
+    location: Barcelona 🇪🇸
+    date: Jun 20
+
+  - name: Code Europe
+    url: https://www.codeeurope.pl/en
+    location: Warsaw 🇵🇱
+    date: May 25
+
+  - name: DevDay Vilnius
+    url: http://devdays.lt/
+    location: Vilnius 🇱🇹
+    date: May 18
+
+  - name: Riga DevDays
+    url: https://rigadevdays.lv/
+    location: Riga 🇱🇻
+    date: May 16
+
+  - name: GIDS
+    url: http://www.developermarch.com/developersummit/2017/report/presentations.html
+    location: Bangalore 🇮🇳
+    date: Apr 26-28
+
+  - name: JavaLand
+    url: http://javaland.eu
+    location: Brühl 🇩🇪
+    date: Mar 9
+
+  - name: jDays
+    url: http://www.jdays.se/
+    location: Gothenburg 🇸🇪
+    date: Mar 7
+
+  - name: Devnexus
+    url: http://devnexus.com/s/index
+    location: Atlanta, GA 🇺🇸
+    date: Feb 24
+
+  - name: Snowcamp
+    url: http://snowcamp.io/2017/en/welcome
+    location: Grenoble 🇫🇷
+    date: Feb 10
+
+- year: 2016
+  conferences:
+
+  - name: Øredev
+    url: http://oredev.org/
+    location: Malmö 🇸🇪
+    date: Nov 10
+
+  - name: Devoxx Morocco
+    url: http://devoxx.ma/
+    location: Casablanca 🇲🇦
+    date: Nov 4
+
+  - name: JavaDay Kiev
+    url: http://javaday.org.ua/kyiv/
+    location: Kyiv 🇺🇦
+    date: Oct 14-15
+
+  - name: JavaOne
+    url: https://www.oracle.com/javaone/index.html
+    location: San Francisco, CA 🇺🇸
+    date: Sep 18
+
+  - name: JavaDay Minsk
+    url: http://javaday.by/
+    location: Minsk 🇧🇾
+    date: Jun 11
+
+  - name: Devoxx UK
+    url: http://www.devoxx.co.uk/
+    location: London 🇬🇧
+    date: Jun 9
+
+  - name: jPrime
+    url: http://jprime.io/
+    location: Sofia 🇧🇬
+    date: May 27
+
+  - name: CybercomDev
+    url: http://cybercomdev.pl/
+    location: Łódź 🇵🇱
+    date: May 21
+
+  - name: GIDS
+    url: http://www.developermarch.com/developersummit/index.html
+    location: Bangalore 🇮🇳
+    date: Apr 28
+
+  - name: JavaLand
+    url: https://www.javaland.eu/1/javaland-2016/
+    location: Brühl 🇩🇪
+    date: Mar 8-9
+
+  - name: Javaforum Malmö
+    url: http://www.jforum.se/jf/?meeting=144
+    location: Malmö 🇸🇪
+    date: Mar 2
+
+  - name: Jfokus
+    url: http://www.jfokus.se/jfokus/index.jsp
+    location: Stockholm 🇸🇪
+    date: Feb 10
+
+- year: 2015
+  conferences:
+
+  - name: Devoxx Morocco
+    url: http://devoxx.ma/en/
+    location: Casablanca 🇲🇦
+    date: Nov 18
+
+  - name: Devoxx Belgium
+    url: http://devoxx.be/
+    location: Antwerp 🇧🇪
+    date: Nov 12
+
+  - name: JavaDay Kiev
+    url: http://javaday.org.ua/
+    location: Kyiv 🇺🇦
+    date: Nov 6-7
+
+  - name: JavaOne
+    url: http://www.oracle.com/javaone/
+    location: San Francisco, CA 🇺🇸
+    date: Oct 27
+
+  - name: TopConf Bucharest
+    url: http://topconf.com/bucharest-2015/
+    location: Bucharest 🇷🇴
+    date: Sep 29
+
+  - name: JEEConf
+    url: http://jeeconf.com/
+    location: Kyiv 🇺🇦
+    date: May 22
+
+  - name: JavaLand
+    url: http://www.javaland.eu/javaland-2015/
+    location: Brühl 🇩🇪
+    date: Mar 24
+
+  - name: jDays
+    url: http://jdays.se/
+    location: Gothenburg 🇸🇪
+    date: Mar 18
+
+  - name: Foo Café Breakfast Seminar
+    url: http://www.foocafe.org/previous_event/devops-for-the-enterprise
+    location: Malmö 🇸🇪
+    date: Feb 27
+
+  - name: ASD Tech Talk, Sony Mobile
+    url: 
+    location: Lund 🇸🇪
+    date: Feb 25
+
+- year: 2014
+  conferences:
+
+  - name: Øredev
+    url: http://oredev.org/2014
+    location: Malmö 🇸🇪
+    date: Nov 7
+
+  - name: JMaghreb 3.0
+    url: http://www.jmaghreb.org/j_en/
+    location: Casablanca 🇲🇦
+    date: Nov 5
+
+  - name: JavaDay Kiev
+    url: http://javaday.org.ua/2014/
+    location: Kyiv 🇺🇦
+    date: Oct 18
+
+  - name: JDD
+    url: http://14.jdd.org.pl/
+    location: Kraków 🇵🇱
+    date: Oct 13
+
+  - name: Agila Sverige
+    url: http://agilasverige.se/
+    location: Stockholm 🇸🇪
+    date: Jun 5
+
+  - name: JEEConf
+    url: http://jeeconf.com/program/#spring-jee7
+    location: Kyiv 🇺🇦
+    date: May 24
+
+  - name: JavaLand
+    url: http://www.javaland.eu/konferenz/vortrag_details_jl.php?tag=&kid=466605&id=471761
+    location: Brühl 🇩🇪
+    date: Mar 25-26
+
+  - name: Software 2014
+    url: http://lanyrd.com/2014/softwar/sctwzz/
+    location: Oslo 🇳🇴
+    date: Feb 26
+
+  - name: Javaforum Göteborg
+    url: http://www.jforum.se/jf/archive.jsp#m117
+    location: Gothenburg 🇸🇪
+    date: Feb 20
+
+- year: 2013
+  conferences:
+
+  - name: jDays
+    url: http://www.jdays.se/speakers#IvarGrimstad
+    location: Gothenburg 🇸🇪
+    date: Nov 26
+
+  - name: JDD
+    url: http://13.jdd.org.pl/program/speakers/ivar-grimstad
+    location: Kraków 🇵🇱
+    date: Oct 14
+
+  - name: JavaOne
+    url: https://oracleus.activeevents.com/2013/connect/sessionDetail.ww?SESSION_ID=3598&tclass=popup
+    location: San Francisco, CA 🇺🇸
+    date: Sep 26
+
+  - name: Javaforum Stockholm
+    url: http://www.javaforum.se/jf/archive.jsp#m110
+    location: Stockholm 🇸🇪
+    date: Sep 18
+
+  - name: Javaforum Malmö
+    url: http://www.javaforum.se/jf/archive.jsp#m109
+    location: Malmö 🇸🇪
+    date: Sep 17
+
+  - name: JavaZone
+    url: http://jz13.java.no/presentation.html?id=d307ae8a
+    location: Oslo 🇳🇴
+    date: Sep 11
+
+  - name: Javaforum Malmö
+    url: http://www.javaforum.se/jf/archive.jsp#m99
+    location: Malmö 🇸🇪
+    date: Mar 26
+
+- year: 2012
+  conferences:
+
+  - name: jDays
+    url: http://www.jdays.se/speakers201212?abstractId=12075711026
+    location: Gothenburg 🇸🇪
+    date: Dec 3
+
+  - name: Agila Sverige
+    url: http://agilasverige.se/static_files/affisch_2012.pdf
+    location: Stockholm 🇸🇪
+    date: Apr 24
+
+- year: 2011
+  conferences:
+
+  - name: Smidig
+    url: http://smidig2011.no/program
+    location: Oslo 🇳🇴
+    date: Nov 14
+
+- year: 2009
+  conferences:
+
+  - name: Javaforum Malmö
+    url: http://www.javaforum.se/jf/archive.jsp#m48
+    location: Malmö 🇸🇪
+    date: Jun 15
+
+- year: 2008
+  conferences:
+
+  - name: Javaforum Malmö
+    url: http://www.javaforum.se/jf/archive.jsp#m29
+    location: Malmö 🇸🇪
+    date: May 22
+
+- year: 2007
+  conferences:
+
+  - name: Javaforum Malmö
+    url: http://www.javaforum.se/jf/archive.jsp#m19
+    location: Malmö 🇸🇪
+    date: Sep 27
