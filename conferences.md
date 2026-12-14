@@ -16,6 +16,4 @@ The slides from my conference talks are posted either on [SpeakerDeck](https://s
 
 {% include conferences.html %}
 
-[Prior Talks](https://www.agilejava.eu/about/speaker-bio/){:target="_blank"}
-
 [← Back to home](/)
