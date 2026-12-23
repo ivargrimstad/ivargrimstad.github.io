@@ -1,0 +1,41 @@
+---
+layout: null
+sitemap: false
+---
+{%- include stats.html -%}
+{%- capture bio %}{% include bio.html %}{% endcapture -%}
+# Ivar Grimstad
+
+> Open Source Developer Advocate at the Eclipse Foundation, Java Champion and international speaker. Proud to be part of the Jakarta EE community. Known as the guy with the Duke tattoo.
+
+## Speaker bio
+
+{{ bio | replace: "</p>", "
+" | strip_html | strip }}
+
+He has spoken at {{ past_count }} listed events in {{ flags.size }} countries since {{ first_year }}.
+
+## Pages
+
+- [Home]({{ site.url }}/): bio, upcoming events and selected talks
+- [Conferences]({{ site.url }}/conferences/): every past and upcoming event
+- [Conferences as JSON]({{ site.url }}/conferences.json): the same list as data
+- [Photo]({{ site.url }}/img/ivar_jc_1000_1000.jpg): portrait, 1000 by 1000 pixels
+- [How to reach Ivar](https://jakarta.ee/community/developer-advocate/)
+
+## Upcoming events
+{% for c in upcoming %}
+- [{{ c.name }}]({{ c.url }}): {{ c.date }}, {{ upcoming_years[forloop.index0] }}, {{ c.location | strip }}
+{%- endfor %}
+
+## Selected talks
+{% for t in site.data.talks %}
+- {{ t.title }} ({{ t.topic }})
+{%- endfor %}
+
+Slides: [SpeakerDeck](https://speakerdeck.com/ivargrimstad), [SlideShare](https://www.slideshare.net/ivargrimstad)
+
+## Profiles
+{% for p in site.data.profiles %}
+- [{{ p.name }}]({{ p.url }})
+{%- endfor %}

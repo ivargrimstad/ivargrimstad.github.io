@@ -1,16 +1,31 @@
+{%- assign now = site.time | date: "%s" | plus: 0 -%}
 {%- assign years = site.data.conferences.years | sort: "year" | reverse -%}
+<div class="tools">
+  <p class="filter" hidden>
+    <label for="filter">Filter by name, city or year</label>
+    <input id="filter" type="search" autocomplete="off">
+  </p>
+  <nav class="years" aria-label="Years">
+    {%- for y in years %}<a href="#{{ y.year }}">{{ y.year }}</a>{% endfor -%}
+  </nav>
+</div>
+<p id="filter-status" class="filter-status" role="status"></p>
 {%- for y in years %}
-<h3 id="{{ y.year }}">{{ y.year }}</h3>
+<section class="year" id="{{ y.year }}">
+<h2>{{ y.year }}</h2>
 <table>
-<tr><th>Name</th><th>Location</th><th>Date</th>{% if y.year > 2021 %}<th>Blog Post</th>{% endif %}</tr>
+<thead class="sr"><tr><th scope="col">Date</th><th scope="col">Name</th><th scope="col">Location</th><th scope="col">Blog post</th></tr></thead>
+<tbody>
 {%- for c in y.conferences %}
+{%- assign start = c.date | split: "-" | first | strip | append: " " | append: y.year | date: "%s" | plus: 0 %}
 <tr>
-<td>{% if c.url %}<a href="{{ c.url }}" target="_blank">{{ c.name }}</a>{% else %}{{ c.name }}{% if c.upcoming %} (*){% endif %}{% endif %}</td>
-<td>{{ c.location }}</td>
-<td>{{ c.date }}</td>
-<td>{% if c.blog %}<a href="{{ c.blog }}" target="_blank">{{ c.name }} {{ y.year }}</a>{% endif %}</td>
+<td class="c-date">{{ c.date }}</td>
+<td class="c-name">{% if c.url %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}{% if start > now %} <span class="tag">Upcoming</span>{% endif %}</td>
+<td class="c-place">{{ c.location }}</td>
+<td class="c-blog">{% if c.blog %}<a href="{{ c.blog }}" aria-label="Blog post about {{ c.name | escape }} {{ y.year }}">Blog post</a>{% endif %}</td>
 </tr>
 {%- endfor %}
+</tbody>
 </table>
+</section>
 {%- endfor %}
-

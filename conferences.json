@@ -1,0 +1,5 @@
+---
+layout: null
+sitemap: false
+---
+{"speaker":"Ivar Grimstad","source":"{{ site.url }}/conferences/","years":{{ site.data.conferences.years | jsonify }}}

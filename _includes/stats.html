@@ -1,0 +1,32 @@
+{%- comment -%}
+Works out figures from _data/conferences.yml. Sets: upcoming (soonest first),
+upcoming_years (the year of each upcoming event, same order),
+past_count, flags, cities, first_year. An event is upcoming until its start date.
+{%- endcomment -%}
+{%- assign now = site.time | date: "%s" | plus: 0 -%}
+{%- assign years = site.data.conferences.years | sort: "year" -%}
+{%- assign first_year = years.first.year -%}
+{%- assign upcoming = "" | split: "" -%}
+{%- assign upcoming_years = "" | split: "" -%}
+{%- assign flags = "" | split: "" -%}
+{%- assign cities = "" | split: "" -%}
+{%- assign past_count = 0 -%}
+{%- for y in years reversed -%}
+  {%- for c in y.conferences -%}
+    {%- assign start = c.date | split: "-" | first | strip | append: " " | append: y.year | date: "%s" | plus: 0 -%}
+    {%- if start > now -%}
+      {%- assign upcoming = upcoming | unshift: c -%}
+      {%- assign upcoming_years = upcoming_years | unshift: y.year -%}
+    {%- else -%}
+      {%- assign past_count = past_count | plus: 1 -%}
+      {%- assign place = c.location | strip -%}
+      {%- assign flag = place | split: " " | last -%}
+      {%- if flag != "🌐" -%}
+        {%- assign flags = flags | push: flag -%}
+        {%- assign cities = cities | push: place -%}
+      {%- endif -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endfor -%}
+{%- assign flags = flags | uniq -%}
+{%- assign cities = cities | uniq -%}

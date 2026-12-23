@@ -1,0 +1,23 @@
+{%- comment -%} Expects the variables from stats.html {%- endcomment -%}
+{%- capture bio %}{% include bio.html %}{% endcapture -%}
+{%- assign me = site.url | append: "/#ivar" -%}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"ProfilePage","@id":"{{ site.url }}/","url":"{{ site.url }}/","name":"Ivar Grimstad","dateModified":"{{ site.time | date_to_xmlschema }}","mainEntity":{"@id":"{{ me }}"}},
+{"@type":"Person","@id":"{{ me }}","name":"Ivar Grimstad","url":"{{ site.url }}/","image":"{{ site.url }}/img/ivar_jc_1000_1000.jpg",
+"jobTitle":"Open Source Developer Advocate","worksFor":{"@type":"Organization","name":"Eclipse Foundation","url":"https://www.eclipse.org"},
+"description":{{ bio | strip_html | strip | normalize_whitespace | jsonify }},
+"award":"Java Champion","knowsAbout":["Open source","Java","Jakarta EE","Open standards","Developer communities"],
+"sameAs":{{ site.data.profiles | map: "url" | jsonify }}}
+{%- for c in upcoming -%}
+{%- assign start = c.date | split: "-" | first | strip | append: " " | append: upcoming_years[forloop.index0] | date: "%Y-%m-%d" -%}
+{%- assign words = c.location | strip | split: " " -%}
+{%- assign flag = words | last -%}
+{%- assign city = c.location | replace: flag, "" | strip -%}
+,
+{"@type":"Event","name":{{ c.name | jsonify }},"url":{{ c.url | jsonify }},"startDate":"{{ start }}","performer":{"@id":"{{ me }}"},"location":
+{%- if flag == "🌐" -%}{"@type":"VirtualLocation","url":{{ c.url | jsonify }}}
+{%- else -%}{"@type":"Place","name":{{ city | jsonify }},"address":{{ city | jsonify }}}{%- endif -%}}
+{%- endfor -%}
+]}
+</script>

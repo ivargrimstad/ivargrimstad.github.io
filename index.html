@@ -1,0 +1,82 @@
+---
+layout: default
+title: Open source speaker and Java Champion
+description: Speaker bio, talks and upcoming conferences for Ivar Grimstad, Open Source Developer Advocate at the Eclipse Foundation and Java Champion.
+image: /img/ivar_jc_1000_1000.jpg
+---
+{% include stats.html %}
+{% include structured-data.html %}
+<section class="hero wrap">
+  <div class="hero-text">
+    <h1>Ivar<br>Grimstad</h1>
+    <p class="tagline">The guy with the Duke tattoo</p>
+    <p class="lead">Open Source Developer Advocate at the <a href="https://www.eclipse.org">Eclipse Foundation</a>, Java Champion and international speaker. Proud to be part of the <a href="https://jakarta.ee/community/developer-advocate/">Jakarta EE community</a>.</p>
+    <p class="actions">
+      <a class="btn" href="https://www.linkedin.com/in/ivargrimstad/">Invite me to speak</a>
+      <a class="btn btn-line" href="#bio">Read my bio</a>
+    </p>
+  </div>
+  <div class="portrait"><img src="/img/ivar_jc_1000_1000.jpg" alt="Ivar Grimstad, smiling with arms crossed, in a Java Champions polo shirt" width="1000" height="1000"></div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    {%- for i in (1..2) %}<div>{% for c in cities limit: 28 %}<span>{{ c }}</span>{% endfor %}</div>{% endfor -%}
+  </div>
+</div>
+
+<section class="wrap stats" aria-label="Speaking in numbers">
+  <p><strong>{{ past_count }}</strong> events</p>
+  <p><strong>{{ flags.size }}</strong> countries</p>
+  <p><strong>{{ cities.size }}</strong> cities</p>
+  <p><strong>{{ first_year }}</strong> first event listed</p>
+</section>
+
+{% if upcoming.size > 0 %}
+<section class="wrap section" id="upcoming">
+  <h2>Meet me next</h2>
+  <ul class="stops">
+    {%- for c in upcoming limit: 6 %}
+    <li><a href="{{ c.url }}">
+      <span class="stop-date">{{ c.date }}, {{ upcoming_years[forloop.index0] }}</span>
+      <span class="stop-name">{{ c.name }}</span>
+      <span class="stop-place">{{ c.location }}</span>
+    </a></li>
+    {%- endfor %}
+  </ul>
+  <p class="aside">My favorite part of every conference is the <em>hallway track</em>. Please come over and say hello. Don't be shy!</p>
+</section>
+{% endif %}
+
+<section class="band" id="bio">
+  <div class="wrap bio">
+    <div>
+      <h2>Speaker bio</h2>
+      <p class="bio-note">Organizers, feel free to use this text and photo.</p>
+      <p class="actions">
+        <button class="btn" type="button" data-copy="#bio-text" hidden>Copy bio</button>
+        <a class="btn btn-line" href="/img/ivar_jc_1000_1000.jpg" download="ivar-grimstad.jpg">Download photo</a>
+      </p>
+      <p class="sr" role="status" id="copy-status"></p>
+    </div>
+    <div class="bio-text" id="bio-text">
+      {% include bio.html %}
+    </div>
+  </div>
+</section>
+
+<section class="wrap section" id="talks">
+  <h2>Selected talks</h2>
+  <ul class="talks">
+    {%- for t in site.data.talks %}
+    <li><span class="talk-title">{{ t.title }}</span><span class="talk-topic">{{ t.topic }}</span></li>
+    {%- endfor %}
+  </ul>
+  <p class="aside">Slides are on <a href="https://speakerdeck.com/ivargrimstad">SpeakerDeck</a> and <a href="https://www.slideshare.net/ivargrimstad">SlideShare</a>.</p>
+</section>
+
+<section class="wrap section">
+  <h2>Where I have been</h2>
+  <p class="flags" role="img" aria-label="Flags of the {{ flags.size }} countries I have spoken in">{% for f in flags %}<span>{{ f }}</span>{% endfor %}</p>
+  <p class="actions"><a class="btn btn-line" href="/conferences/">See every conference</a></p>
+</section>

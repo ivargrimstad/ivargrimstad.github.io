@@ -1,2 +1,14 @@
 title: Ivar Grimstad
 description: The guy with the Duke tattoo
+url: https://theguywiththeduketattoo.com
+baseurl: ""
+lang: en
+author:
+  name: Ivar Grimstad
+  twitter: ivar_grimstad
+twitter:
+  username: ivar_grimstad
+  card: summary
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
