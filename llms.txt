@@ -6,7 +6,7 @@ sitemap: false
 {%- capture bio %}{% include bio.html %}{% endcapture -%}
 # Ivar Grimstad
 
-> Open Source Developer Advocate at the Eclipse Foundation, Java Champion and international speaker. Known as the guy with the Duke tattoo.
+> Open Source Developer Advocate at the Eclipse Foundation, Java Champion and international speaker. Proud to be part of the Jakarta EE community. Known as the guy with the Duke tattoo.
 
 ## Speaker bio
 
