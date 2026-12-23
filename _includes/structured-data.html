@@ -5,7 +5,7 @@
 {"@context":"https://schema.org","@graph":[
 {"@type":"ProfilePage","@id":"{{ site.url }}/","url":"{{ site.url }}/","name":"Ivar Grimstad","dateModified":"{{ site.time | date_to_xmlschema }}","mainEntity":{"@id":"{{ me }}"}},
 {"@type":"Person","@id":"{{ me }}","name":"Ivar Grimstad","url":"{{ site.url }}/","image":"{{ site.url }}/img/ivar_jc_1000_1000.jpg",
-"jobTitle":"Jakarta EE Developer Advocate","worksFor":{"@type":"Organization","name":"Eclipse Foundation","url":"https://www.eclipse.org"},
+"jobTitle":"Open Source Developer Advocate","worksFor":{"@type":"Organization","name":"Eclipse Foundation","url":"https://www.eclipse.org"},
 "description":{{ bio | strip_html | strip | normalize_whitespace | jsonify }},
 "award":"Java Champion","knowsAbout":["Open source","Java","Jakarta EE","Open standards","Developer communities"],
 "sameAs":{{ site.data.profiles | map: "url" | jsonify }}}
